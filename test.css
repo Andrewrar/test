@@ -1,0 +1,12 @@
+.navbar {
+    background: #00bf85 !important;
+}
+
+.btn {
+    background: #1c9a06 !important;
+    border-radius: 12px;
+    width: 150px;
+}
+.navbar__bg {
+    background-color: #846632;
+}
